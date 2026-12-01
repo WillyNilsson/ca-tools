@@ -1,0 +1,2 @@
+t,v,k,N,file,source_detail,construction,builds_on,credit,notes
+9,2,23,4192,CA_4192_9_23_2.txt,Self-contained Python 3.12.14 construction recipe in HOW.md.,Greedy set cover over cyclic column rotations and binary complements followed by greedy repair of individual rows.,group-ms2005;density-bc2009,"OpenAI ChatGPT (GPT-6 Astra Pro), directed by Willy Nilsson (project coordinator)",AI-generated from scratch. Exact independent exhaustive checks passed.
